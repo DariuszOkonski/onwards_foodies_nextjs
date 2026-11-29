@@ -19,12 +19,7 @@ export default function MealsPage() {
       </header>
 
       <main className={classes.main}>
-        <h1>Main</h1>
-        <h1>Main</h1>
-        <h1>Main</h1>
-        <h1>Main</h1>
-        <h1>Main</h1>
-        <h1>Main</h1>
+        <MealsPage meals={[]} />
       </main>
     </>
   );
